@@ -48,3 +48,18 @@ Aby zatrzymać kontenery można użyć skryptu `stop.sh` również z folderu `/
 ```shell
 ./stop.sh
 ```
+
+## Zadanie 2A
+Aby uruchomić serwer oraz klienta należy wejść do folderu `/zad2a` oraz uruchomić skrypt `run.sh`
+
+```shell
+cd zad2a
+./run.sh
+```
+
+Docker compose uruchomi kontenery serwera i klienta, po zakończeniu działania jednego z nich, kontenery zostaną automatycznie zatrzymane.
+Aby zatrzymać kontenery można użyć skryptu `stop.sh` również z folderu `/zad2a`
+
+```shell
+./stop.sh
+```
