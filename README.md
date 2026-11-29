@@ -58,6 +58,9 @@ cd zad2a
 ```
 
 Docker compose uruchomi kontenery serwera i klienta, po zakończeniu działania jednego z nich, kontenery zostaną automatycznie zatrzymane.
+
+W naszym rozwiązaniu serwer został napisany w C, a klient w Pythonie, aby ułatwić analizę danych, które to według treści zadania mają być zbierane po stronie klienta. Klient wysyła datagramy i oczekuje odpowiedzi, na ich podstawie (lub ich braku) oblicza statystki i generuje wykresy. Serwer w C nasłuchuje na podanym porcie i weryfikuje poprawność otrzymanych datagramów, jeśli datagram jest prawidłowy odsyła do klienta odpowiedni komunikat. Weryfikacja datagramu odbywa się na podstawie porównania zadeklarowanego rozmiaru oraz faktycznej liczby odczytanych bajtów. Sprawozdanie znajduje się w folderze `/zad2a`.
+
 Aby zatrzymać kontenery można użyć skryptu `stop.sh` również z folderu `/zad2a`
 
 ```shell
